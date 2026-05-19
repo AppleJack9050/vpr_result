@@ -1,0 +1,139 @@
+Non-parametric statistical comparison
+PairVPR+FF (ours) vs baselines
+10 runs, one-sided tests
+
+k = 50, metric = PSNR, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = PSNR, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = PSNR, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = SSIM, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = SSIM, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = SSIM, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 50, metric = LPIPS, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 50, metric = LPIPS, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 50, metric = LPIPS, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 70, metric = PSNR, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = PSNR, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = PSNR, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = SSIM, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = SSIM, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = SSIM, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 70, metric = LPIPS, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 70, metric = LPIPS, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 70, metric = LPIPS, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 100, metric = PSNR, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = PSNR, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = PSNR, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = SSIM, baseline = FoL
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = SSIM, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = SSIM, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : 1.000
+
+k = 100, metric = LPIPS, baseline = FoL
+  Wilcoxon p-value      : 0.002930
+  Mann–Whitney p-value : 0.001101
+  Cliff's delta        : -0.820
+
+k = 100, metric = LPIPS, baseline = UniPR-3D
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
+k = 100, metric = LPIPS, baseline = EDTformer
+  Wilcoxon p-value      : 0.000977
+  Mann–Whitney p-value : 0.000091
+  Cliff's delta        : -1.000
+
